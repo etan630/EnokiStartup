@@ -1,0 +1,9 @@
+{
+  "app": "python app.py",
+  "context": {
+    "account": "014468369263",
+    "cert_arn": "arn:aws:acm:us-east-1:014468369263:certificate/c788980b-0b46-40b5-9052-7aeb2d0afa8f",
+    "@aws-cdk/aws-ec2:defaultSubnetType": "PUBLIC",
+    "@aws-cdk/core:stackRelativeExports": true
+  }
+}

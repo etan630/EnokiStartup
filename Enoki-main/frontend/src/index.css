@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-enoki-50: #faf5f0;
+  --color-enoki-100: #f0e6d8;
+  --color-enoki-200: #e0ccb0;
+  --color-enoki-300: #cead80;
+  --color-enoki-400: #b88c55;
+  --color-enoki-500: #a37640;
+  --color-enoki-600: #8c6035;
+  --color-enoki-700: #724c2e;
+  --color-enoki-800: #5e3e2a;
+  --color-enoki-900: #4e3425;
+  --color-enoki-950: #2c1b13;
+
+  --color-slate-750: #293548;
+}
